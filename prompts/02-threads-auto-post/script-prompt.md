@@ -21,7 +21,7 @@ Threads API で公式アカウントとして投稿する Node.js のスクリ�
 - 1回の実行で最大3件
 
 # 動き
-- 投稿ごとに posted／skipped／failed と理由を JSON で出力する
+- 投稿ごとに posted／skipped／failed と理由を JSON で出力する。posted のものには、運用ページの投稿ID、Threads の投稿ID（threads_publish の結果の id）、公開URL（permalink。取れなければ null）を含める
 - 失敗しても、同じ実行の中では再試行しない（二重投稿を防ぐため）
 - 投稿せずに判定だけ確かめる --dry-run を付ける
 - トークンは環境変数から読み、画面やログに出さない
