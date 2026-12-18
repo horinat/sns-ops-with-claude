@@ -26,6 +26,7 @@ SNS運用ページの投稿が公開されたかを照合し、反応の数を�
 
 # 反応の取り込み（スクリプト2）
 - Threads：公開済みの投稿（直近60日）について、投稿一覧から投稿 ID を調べ、インサイト（views, likes, replies, reposts, quotes, shares）を取得する
+- 投稿一覧に出てこない投稿があるので、前回の meta/insights にその投稿の投稿 ID（公開URLが同じもの）が残っていれば、それを使う
 - X：公開済みの投稿について、publishedUrl の投稿 ID と同じ行を投稿ログから探し、数を写す（impression_count→views、like_count→likes、reply_count→replies、retweet_count→reposts、quote_count→quotes、bookmark_count→bookmarks）
 - 空欄や数字でない値は「不明」（null）とし、0 とみなさない
 - 取得できなかった投稿は前回の数を残し、理由を記録する。投稿ログの記録開始より前の X の投稿は「対象外」と数える
